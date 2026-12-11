@@ -1,0 +1,11 @@
+# VehicleGPT dependencies (install all at once; later phases use them)
+numpy>=1.26
+pandas>=2.1
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.50
+plotly>=5.20
+requests>=2.31
+scikit-learn>=1.4      # Phase: anomaly/fault model training
+pydantic>=2.6
+# Optional, later phase (local LLM): llama-cpp-python
